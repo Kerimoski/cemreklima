@@ -1,36 +1,241 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Cemre Klima - Profesyonel Isı Sistemleri Web Sitesi
 
-## Getting Started
+Modern, profesyonel ve etkileyici bir web sitesi. Isı pompası, VRF sistemleri, kombi satışı ve bakım hizmetleri sunan Cemre Klima için geliştirilmiştir.
 
-First, run the development server:
+## 🚀 Özellikler
 
-```bash
+- ✨ Modern ve responsive tasarım
+- 🎨 Tailwind CSS ile profesyonel görünüm
+- 🎬 Framer Motion ile akıcı animasyonlar
+- 📧 EmailJS ile iletişim formu entegrasyonu
+- 📱 Mobil, tablet ve masaüstü uyumlu
+- ⚡ Next.js 14+ ile yüksek performans
+- 🎯 SEO optimize edilmiş
+- 📦 Statik export desteği
+
+## 🛠 Teknoloji Yığını
+
+- **Framework**: Next.js 14+ (App Router)
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: React Icons (Heroicons 2)
+- **Email**: EmailJS
+- **Language**: TypeScript
+- **Font**: Inter (Google Fonts)
+
+## 📁 Proje Yapısı
+
+\`\`\`
+cemreklima/
+├── app/
+│   ├── layout.tsx          # Ana layout (Navbar, Footer)
+│   ├── page.tsx            # Ana Sayfa
+│   ├── services/
+│   │   └── page.tsx        # Hizmetler Sayfası
+│   ├── about/
+│   │   └── page.tsx        # Hakkımızda Sayfası
+│   ├── contact/
+│   │   └── page.tsx        # İletişim Sayfası
+│   └── globals.css         # Global stiller
+├── components/
+│   ├── Navbar.tsx          # Navigasyon bileşeni
+│   ├── Footer.tsx          # Footer bileşeni
+│   ├── Hero.tsx            # Hero bölüm bileşeni
+│   ├── ContactCTA.tsx      # CTA bileşeni
+│   └── ServiceCard.tsx     # Hizmet kartı bileşeni
+├── data/
+│   ├── services.js         # Hizmet verileri
+│   └── testimonials.js     # Müşteri yorumları
+├── public/
+│   ├── images/             # Görseller
+│   └── icons/              # İkonlar
+├── next.config.ts          # Next.js yapılandırması
+├── tailwind.config.js      # Tailwind yapılandırması
+└── package.json
+\`\`\`
+
+## 🎨 Renk Paleti
+
+- **Birincil (Lacivert)**: `#0F172A` - Güven ve profesyonellik
+- **İkincil (Beyaz)**: `#FFFFFF` - Arka plan ve yazı
+- **Vurgu (Turuncu)**: `#F97316` - CTA butonları ve vurgular
+- **Açık Gri**: `#F3F4F6` - Alt arka plan
+- **Koyu Gri**: `#6B7280` - Yan metin
+
+## 📄 Sayfalar
+
+### 1. Ana Sayfa (/)
+- Hero bölümü
+- Hizmetler özeti
+- Neden Cemre Klima?
+- İstatistikler
+- Nasıl çalışıyoruz?
+- İletişim CTA
+
+### 2. Hizmetler (/services)
+- Tüm hizmetler detaylı
+- Isı Pompası Kurulumu
+- VRF Sistemleri
+- Bakım & Servis
+- Kombi Satış ve Montaj
+- SSS bölümü
+
+### 3. Hakkımızda (/about)
+- Şirket hikayesi
+- Misyon ve vizyon
+- Değerlerimiz
+- Başarılarımız
+- Müşteri testimoniyal'ları
+
+### 4. İletişim (/contact)
+- İletişim formu (EmailJS)
+- İletişim bilgileri
+- Çalışma saatleri
+- Harita (placeholder)
+
+## 🚀 Kurulum
+
+### Gereksinimler
+
+- Node.js 18+
+- npm veya yarn
+
+### Adımlar
+
+1. **Bağımlılıkları yükleyin:**
+
+\`\`\`bash
+npm install
+\`\`\`
+
+2. **EmailJS Konfigürasyonu (İsteğe Bağlı):**
+
+\`app/contact/page.tsx\` dosyasında EmailJS kimlik bilgilerinizi ekleyin:
+
+\`\`\`typescript
+const SERVICE_ID = 'YOUR_SERVICE_ID';
+const TEMPLATE_ID = 'YOUR_TEMPLATE_ID';
+const PUBLIC_KEY = 'YOUR_PUBLIC_KEY';
+\`\`\`
+
+EmailJS hesabı oluşturmak için: [https://www.emailjs.com/](https://www.emailjs.com/)
+
+3. **Geliştirme sunucusunu başlatın:**
+
+\`\`\`bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+\`\`\`
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. **Tarayıcıda açın:**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+[http://localhost:3000](http://localhost:3000)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Derleme ve Dağıtım
 
-## Learn More
+### Geliştirme
 
-To learn more about Next.js, take a look at the following resources:
+\`\`\`bash
+npm run dev
+\`\`\`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Production Build
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+\`\`\`bash
+npm run build
+\`\`\`
 
-## Deploy on Vercel
+### Statik Export
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+\`\`\`bash
+npm run build
+\`\`\`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Build işlemi tamamlandığında \`out/\` klasöründe statik dosyalarınız hazır olacaktır.
+
+### Dağıtım Seçenekleri
+
+- **Vercel** (Önerilen): [vercel.com](https://vercel.com)
+- **Netlify**: [netlify.com](https://netlify.com)
+- **GitHub Pages**: Statik hosting
+- **Klasik Hosting**: \`out/\` klasörünü FTP ile yükleyin
+
+## 🎨 Özelleştirme
+
+### Renkler
+
+\`tailwind.config.js\` dosyasından renkleri özelleştirebilirsiniz:
+
+\`\`\`javascript
+colors: {
+  primary: {
+    DEFAULT: '#0F172A',
+    // ...
+  },
+  accent: {
+    DEFAULT: '#F97316',
+    // ...
+  },
+}
+\`\`\`
+
+### İçerik
+
+- **Hizmetler**: \`data/services.js\`
+- **Testimoniyal'lar**: \`data/testimonials.js\`
+- **İletişim Bilgileri**: \`components/Footer.tsx\` ve \`app/contact/page.tsx\`
+
+### Görseller
+
+Görsellerinizi \`public/images/\` klasörüne ekleyin ve ilgili sayfalarda kullanın.
+
+## 📱 Responsive Tasarım
+
+Site tüm cihazlarda mükemmel görünüm sağlar:
+
+- **Mobil**: 320px - 768px
+- **Tablet**: 768px - 1024px
+- **Masaüstü**: 1024px+
+
+## 🔧 Sorun Giderme
+
+### Build Hatası
+
+Eğer build sırasında hata alırsanız:
+
+\`\`\`bash
+rm -rf .next node_modules
+npm install
+npm run build
+\`\`\`
+
+### TypeScript Hataları
+
+TypeScript strict mode kapalı tutulabilir:
+
+\`tsconfig.json\`:
+\`\`\`json
+{
+  "compilerOptions": {
+    "strict": false
+  }
+}
+\`\`\`
+
+## 📞 Destek
+
+Sorularınız için:
+- E-posta: info@cemreklima.com
+- Telefon: +90 (312) 123 45 67
+
+## 📝 Lisans
+
+© 2025 Cemre Klima. Tüm hakları saklıdır.
+
+## 🙏 Teşekkürler
+
+Bu proje aşağıdaki harika araçlar kullanılarak geliştirilmiştir:
+- [Next.js](https://nextjs.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Framer Motion](https://www.framer.com/motion/)
+- [React Icons](https://react-icons.github.io/react-icons/)
+- [EmailJS](https://www.emailjs.com/)

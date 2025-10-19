@@ -1,0 +1,15 @@
+# Bu dosyanın içeriğini kopyala ve sunucunda .htaccess olarak kaydet
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  
+  # Eğer dosya veya dizin değilse
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  
+  # .html uzantısı olmadan erişim sağla
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.*)$ $1.html [L]
+</IfModule>
+
